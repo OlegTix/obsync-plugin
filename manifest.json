@@ -1,0 +1,10 @@
+{
+  "id": "obsync",
+  "name": "ObSync",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Быстрая real-time синхронизация хранилищ Obsidian через личный Go-сервер (HTTPS/2 + WSS, 3-way merge, multi-vault, iOS/Android/Desktop).",
+  "author": "Oleg (ENKRAT)",
+  "authorUrl": "https://enkrat.ru",
+  "isDesktopOnly": false
+}
